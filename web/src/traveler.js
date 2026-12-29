@@ -1,6 +1,6 @@
-import * as THREE from 'three'
-import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js'
-import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js'
+import * as THREE from '../vendor/three.module.min.js'
+import { RoundedBoxGeometry } from '../vendor/RoundedBoxGeometry.js'
+import { mergeGeometries } from '../vendor/BufferGeometryUtils.js'
 import { createGlider } from './glider.js'
 
 const { sin, cos, PI, min, max } = Math

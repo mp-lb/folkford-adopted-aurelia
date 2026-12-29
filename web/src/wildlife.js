@@ -1,4 +1,4 @@
-import * as T from 'three'
+import * as T from '../vendor/three.module.min.js'
 const { sin, cos, hypot } = Math
 
 // A flock or a patch of butterflies shares one dynamic vertex buffer. Wing

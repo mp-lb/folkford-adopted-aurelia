@@ -1,5 +1,5 @@
-import * as THREE from 'three'
-import { Water } from 'three/addons/objects/Water.js'
+import * as THREE from '../vendor/three.module.min.js'
+import { Water } from '../vendor/Water.js'
 
 const TAU = 2 * Math.PI
 const { lerp, smoothstep } = THREE.MathUtils

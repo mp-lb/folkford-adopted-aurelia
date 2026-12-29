@@ -1,4 +1,4 @@
-import { CatmullRomCurve3, Vector3 } from 'three'
+import { CatmullRomCurve3, Vector3 } from '../vendor/three.module.min.js'
 import { trails } from './island.js'
 
 const { max, min, abs, sin, cos, PI } = Math

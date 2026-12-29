@@ -1,4 +1,4 @@
-import { BufferAttribute, Vector4 } from 'three'
+import { BufferAttribute, Vector4 } from '../vendor/three.module.min.js'
 
 // Keep the bounds of individual trees and signposts even when hundreds of
 // them share a draw call. Fade the whole prop instead of slicing it in half.

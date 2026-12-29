@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { bindLook, createLook, lookDelta, readLookSettings, MAX_PITCH } from '../src/look.js'
+import { bindLook, createLook, lookDelta, readLookSettings, MAX_PITCH } from '../web/src/look.js'
 
 const defaults = { invertY: false, sensitivity: 100 }
 const near = (a, b) => assert.ok(Math.abs(a - b) < 1e-6, `${a} != ${b}`)

@@ -1,4 +1,4 @@
-import * as T from 'three'
+import * as T from '../vendor/three.module.min.js'
 import { modelKit, radialTexture } from './beacon.js'
 
 const { sin, cos, PI } = Math

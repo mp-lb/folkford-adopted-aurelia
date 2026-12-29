@@ -1,4 +1,4 @@
-import { Vector3, MathUtils } from 'three'
+import { Vector3, MathUtils } from '../vendor/three.module.min.js'
 import { createLook, MIN_PITCH } from './look.js'
 
 const { sin, cos, hypot, min, max } = Math

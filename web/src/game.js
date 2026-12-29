@@ -1,4 +1,4 @@
-import * as T from 'three'
+import * as T from '../vendor/three.module.min.js'
 import { createIsland, height, footing } from './island.js'
 import { createSky } from './sky.js'
 import { createEffects } from './effects.js'

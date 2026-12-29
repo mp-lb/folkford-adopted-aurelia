@@ -1,5 +1,5 @@
-import * as T from 'three'
-import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js'
+import * as T from '../vendor/three.module.min.js'
+import { mergeGeometries } from '../vendor/BufferGeometryUtils.js'
 
 const { PI, sin, cos } = Math
 const TAU = 2 * PI

@@ -2,9 +2,9 @@
 // Node does no drawing here. Browser-specific visuals are checked separately.
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { createGame } from '../src/game.js'
-import { createMotor } from '../src/motion.js'
-import { trails } from '../src/island.js'
+import { createGame } from '../web/src/game.js'
+import { createMotor } from '../web/src/motion.js'
+import { trails } from '../web/src/island.js'
 
 const still = { forward: 0, side: 0, jump: false, turn: 0, tilt: 0 }
 const events = []
@@ -137,7 +137,7 @@ test('the sail closes automatically on splashdown', () => {
 })
 
 test('a pinned marker only targets uncollected shards', async () => {
-  const { shardAt } = await import('../src/map.js')
+  const { shardAt } = await import('../web/src/map.js')
   const map = { getBoundingClientRect: () => ({ left: 100, top: 50, width: 360, height: 360 }) }
   const shard = { x: 10, z: 38, found: false }
   assert.equal(shardAt(map, 295, 287, [shard]), shard)

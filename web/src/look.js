@@ -1,4 +1,4 @@
-import { MathUtils } from 'three'
+import { MathUtils } from '../vendor/three.module.min.js'
 
 const { clamp } = MathUtils
 export const MIN_PITCH = -0.37

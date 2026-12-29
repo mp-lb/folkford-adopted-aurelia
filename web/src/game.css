@@ -1,3 +1,6 @@
+p { position: static; inset: auto; text-align: inherit; }
+#licenses { white-space: pre-wrap; font: 13px/1.5 var(--ui); user-select: text; }
+summary { cursor: pointer; }
 * {
   box-sizing: border-box;
 }

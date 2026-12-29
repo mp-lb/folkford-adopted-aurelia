@@ -1,9 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { PerspectiveCamera, Vector3 } from 'three'
-import { createMotor, createView } from '../src/motion.js'
-import { height } from '../src/island.js'
-import { lookDelta, MIN_PITCH } from '../src/look.js'
+import { PerspectiveCamera, Vector3 } from '../web/vendor/three.module.min.js'
+import { createMotor, createView } from '../web/src/motion.js'
+import { height } from '../web/src/island.js'
+import { lookDelta, MIN_PITCH } from '../web/src/look.js'
 
 const still = { forward: 0, side: 0 }
 const run = { forward: 1, side: 0, fast: true }

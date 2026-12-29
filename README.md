@@ -2,11 +2,17 @@
 
 Explore a windswept island at sunset. Walk or glide through seven sun shards in any order to restore the lighthouse. After the beacon lights, you can keep exploring or take a flight from the newly opened lookout.
 
-**▶ Play in your browser: https://ammosu.github.io/aurelia-isle-of-light/**
+## Folkford edition
+
+Adapted from [ammosu’s original game](https://github.com/ammosu/aurelia-isle-of-light/tree/fe24eacd37dca054957f7e5ba35b9ccb099b0da5). This solo edition uses the Folkford canvas, loading indicator and request context. Right-drag requests mouse capture. Progress lasts for the current session. Fullscreen and saved preferences depend on browser permissions.
+
+The Folkford builder bundles `web/main.ts` directly. No installation or network access is needed by the game. The frame reads `folkford.yaml` for mouse capture and `folkford.json` for registration. The standalone build below uses the same entry point.
+
+Three.js 0.180.0 lives in `web/vendor` with its [MIT license](web/vendor/LICENSE). The two minified modules come from the npm package’s build directory. Water, RoundedBoxGeometry and BufferGeometryUtils come from examples/jsm with local import paths. Keep the notices in `web/notices.ts` and `folkford.json` in sync with both licenses. Players can read them under **How to play → Credits and licenses**.
 
 ![Sunset over Aurelia](out/Aurelia.png)
 
-Or build it yourself (see *Development*) and open **dist/index.html** in a WebGL 2 browser. The production build is one self-contained file and works offline. Sound begins with your first interaction.
+Build it yourself (see *Development*) and open **dist/index.html** in a WebGL 2 browser. The production build is one self-contained file and works offline. Sound begins with your first interaction.
 
 ## Getting around
 

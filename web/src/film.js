@@ -1,4 +1,4 @@
-import * as T from 'three'
+import * as T from '../vendor/three.module.min.js'
 
 // Work in linear light through the optical passes. Extract only the very
 // brightest parts of the image, diffuse them at quarter size, then grade.

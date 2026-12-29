@@ -1,4 +1,4 @@
-import { MathUtils } from 'three'
+import { MathUtils } from '../vendor/three.module.min.js'
 
 // The suggested circuit ends with a long glide from North Pass across the bay.
 // The route is advice only. Walking into any shard still collects it.

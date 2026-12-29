@@ -1,4 +1,4 @@
-import { MathUtils, Vector3 } from 'three'
+import { MathUtils, Vector3 } from '../vendor/three.module.min.js'
 import { wrap } from './motion.js'
 
 const { PI, abs, atan, atan2, hypot, tan, min, max } = Math
